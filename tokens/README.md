@@ -1,38 +1,38 @@
-# TokenResult Parsed @ 2026-12-07 06:01:22.174375 
+# TokenResult Parsed @ 2026-12-09 09:28:44.451621 
 
 ## Result 
- ::: 519 chains  ::: 4241 verified ::: 4747 total_saved ::: 69468 duplicates ::: 
-- 56  :::  BSC  :::  966 :::  {'DefiPrime', 'Via', 'Kleros', 'Uniswap', 'Natives', 'PancakeSwapExtended', '1inch', 'ViaAll', 'LiFi', 'PancakeSwapAll', 'PancakeSwapDefault', 'PancakeSwap100'} 
-- 1  :::  ETH  :::  2023 :::  {'Furucombo', 'CoinGecko', 'ViaAll', 'LiFi', 'Set', 'CMC-ERC20', 'Via', 'Kleros', 'Compound', 'Gemini', 'CMC-SC', 'TokenSoftWrapped', 'TokenNameService', '1inch', 'Agora', 'Messari', 'MyCrypto', 'DefiPrime', 'Dharma', 'RollSocialMoney', 'BA', 'Natives', 'CMC-DEFI', 'Zerion', 'Optimism', 'Uniswap', 'Aave', 'UMA'} 
-- 137  :::  Polygon  :::  410 :::  {'Via', 'Kleros', 'Natives', '1inch', 'ViaAll', 'LiFi', 'Uniswap'} 
-- 100  :::  GNO  :::  244 :::  {'Via', 'Kleros', 'Natives', '1inch', 'ViaAll', 'LiFi'} 
-- 42161  :::  ETH  :::  137 :::  {'DefiPrime', 'Via', 'Kleros', 'Natives', '1inch', 'TokenNameService', 'ViaAll', 'LiFi', 'Uniswap'} 
-- 10  :::  ETH  :::  120 :::  {'Via', 'Kleros', 'TokenNameService', '1inch', 'Natives', 'ViaAll', 'LiFi', 'Optimism', 'Uniswap'} 
-- 43114  :::  AVAX  :::  191 :::  {'Via', 'Kleros', 'Natives', '1inch', 'ViaAll', 'LiFi', 'Uniswap'} 
-- 250  :::  FTM  :::  55 :::  {'Via', 'Kleros', 'Natives', '1inch', 'ViaAll'} 
-- 42220  :::  CELO  :::  29 :::  {'Via', 'Kleros', 'Natives', 'ViaAll', 'LiFi', 'Uniswap'} 
-- 324  :::  ETH  :::  3 :::  {'Kleros', 'Natives', '1inch', 'LiFi', 'Uniswap'} 
-- 8217  :::  KLAY  :::  1 :::  {'Natives', 'LiFi', '1inch'} 
-- 1313161554  :::  NEAR  :::  16 :::  {'Natives', '1inch', 'Via', 'ViaAll'} 
-- 42  :::  LUKSO  :::  5 :::  {'Via', 'Compound', 'Natives', 'ViaAll', 'Uniswap'} 
+ ::: 519 chains  ::: 4234 verified ::: 4740 total_saved ::: 69447 duplicates ::: 
+- 56  :::  BSC  :::  963 :::  {'Via', 'Uniswap', 'Kleros', 'ViaAll', 'Natives', 'PancakeSwapExtended', 'DefiPrime', 'LiFi', 'PancakeSwapAll', 'PancakeSwapDefault', 'PancakeSwap100', '1inch'} 
+- 1  :::  ETH  :::  2019 :::  {'Gemini', 'Aave', '1inch', 'CMC-DEFI', 'Via', 'Kleros', 'Uniswap', 'TokenNameService', 'Agora', 'TokenSoftWrapped', 'DefiPrime', 'Natives', 'MyCrypto', 'Furucombo', 'Optimism', 'BA', 'Zerion', 'LiFi', 'Compound', 'UMA', 'Messari', 'ViaAll', 'RollSocialMoney', 'Dharma', 'CMC-ERC20', 'CMC-SC', 'CoinGecko', 'Set'} 
+- 137  :::  Polygon  :::  410 :::  {'Via', 'Uniswap', 'Kleros', 'ViaAll', 'Natives', 'LiFi', '1inch'} 
+- 100  :::  GNO  :::  243 :::  {'Natives', 'Via', 'Kleros', 'ViaAll', 'LiFi', '1inch'} 
+- 42161  :::  ETH  :::  137 :::  {'Via', 'Uniswap', 'Kleros', 'ViaAll', 'TokenNameService', 'Natives', 'DefiPrime', 'LiFi', '1inch'} 
+- 10  :::  ETH  :::  120 :::  {'Via', 'Uniswap', 'TokenNameService', 'ViaAll', 'Kleros', 'Natives', 'Optimism', 'LiFi', '1inch'} 
+- 43114  :::  AVAX  :::  192 :::  {'Via', 'Uniswap', 'Kleros', 'ViaAll', 'Natives', 'LiFi', '1inch'} 
+- 250  :::  FTM  :::  55 :::  {'Via', 'Kleros', 'ViaAll', 'Natives', '1inch'} 
+- 42220  :::  CELO  :::  29 :::  {'Via', 'Kleros', 'Uniswap', 'ViaAll', 'Natives', 'LiFi'} 
+- 324  :::  ETH  :::  3 :::  {'Natives', 'Kleros', 'Uniswap', 'LiFi', '1inch'} 
+- 8217  :::  KLAY  :::  1 :::  {'LiFi', 'Natives', '1inch'} 
+- 1313161554  :::  NEAR  :::  16 :::  {'Natives', 'ViaAll', 'Via', '1inch'} 
+- 42  :::  LUKSO  :::  5 :::  {'Via', 'Uniswap', 'ViaAll', 'Compound', 'Natives'} 
 - 592  :::  ASTR  :::  1 :::  {'Natives', 'ViaAll'} 
-- 1284  :::  MOON  :::  1 :::  {'Natives', 'Via', 'ViaAll'} 
-- 66  :::  okxchain  :::  1 :::  {'Natives', 'Via', 'ViaAll'} 
-- 1285  :::  MOON  :::  1 :::  {'Natives', 'Via', 'ViaAll'} 
-- 25  :::  CRO  :::  28 :::  {'Natives', 'LiFi', 'Via', 'ViaAll'} 
+- 1284  :::  MOON  :::  1 :::  {'Natives', 'ViaAll', 'Via'} 
+- 66  :::  okxchain  :::  1 :::  {'Natives', 'ViaAll', 'Via'} 
+- 1285  :::  MOON  :::  1 :::  {'Natives', 'ViaAll', 'Via'} 
+- 25  :::  CRO  :::  28 :::  {'LiFi', 'ViaAll', 'Natives', 'Via'} 
 - 9001  :::  Evmos  :::  1 :::  {'Natives', 'ViaAll'} 
-- 122  :::  FUSE  :::  14 :::  {'Natives', 'LiFi', 'Via', 'ViaAll'} 
+- 122  :::  FUSE  :::  14 :::  {'LiFi', 'ViaAll', 'Natives', 'Via'} 
 - 128  :::  Heco  :::  1 :::  {'Natives', 'ViaAll'} 
-- 40  :::  TLOS  :::  2 :::  {'Natives', 'LiFi', 'Via', 'ViaAll'} 
+- 40  :::  TLOS  :::  2 :::  {'LiFi', 'ViaAll', 'Via', 'Natives'} 
 - 321  :::  KCC  :::  1 :::  {'Natives', 'ViaAll'} 
-- 14  :::  FLR  :::  1 :::  {'Natives', 'LiFi'} 
-- 30  :::  RSK  :::  1 :::  {'Natives', 'LiFi'} 
-- 50  :::  XDC  :::  1 :::  {'Natives', 'LiFi'} 
-- 88  :::  TOMO  :::  1 :::  {'Natives', 'LiFi'} 
-- 1088  :::  ETH  :::  1 :::  {'Natives', 'LiFi'} 
-- 2020  :::  PublicMint  :::  1 :::  {'Natives', 'LiFi'} 
-- 5000  :::  ETH  :::  1 :::  {'Natives', 'LiFi'} 
-- 42170  :::  ETH  :::  1 :::  {'Natives', 'LiFi'} 
+- 14  :::  FLR  :::  1 :::  {'LiFi', 'Natives'} 
+- 30  :::  RSK  :::  1 :::  {'LiFi', 'Natives'} 
+- 50  :::  XDC  :::  1 :::  {'LiFi', 'Natives'} 
+- 88  :::  TOMO  :::  1 :::  {'LiFi', 'Natives'} 
+- 1088  :::  ETH  :::  1 :::  {'LiFi', 'Natives'} 
+- 2020  :::  PublicMint  :::  1 :::  {'LiFi', 'Natives'} 
+- 5000  :::  ETH  :::  1 :::  {'LiFi', 'Natives'} 
+- 42170  :::  ETH  :::  1 :::  {'LiFi', 'Natives'} 
 - 2  :::  EXP  :::  1 :::  {'Natives'} 
 - 7  :::  TCH  :::  1 :::  {'Natives'} 
 - 8  :::  UBQ  :::  1 :::  {'Natives'} 
